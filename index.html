@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment Booking</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <h2>Appointment Booking</h2>
+  <p class="sub">Select a time slot to book</p>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-label">Total</div>
+      <div class="stat-value" id="stat-total">16</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Available</div>
+      <div class="stat-value" id="stat-available">16</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Booked</div>
+      <div class="stat-value" id="stat-booked">0</div>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="available">Available</button>
+    <button class="filter-btn" data-filter="booked">Booked</button>
+  </div>
+
+  <div class="slots-grid" id="slots-grid"></div>
+
+  <div class="actions">
+    <button id="book-btn" disabled>Book selected</button>
+    <button id="clear-btn">Clear</button>
+  </div>
+
+  <hr />
+
+  <div class="bookings-title">Your bookings</div>
+  <div id="bookings-container">
+    <div class="empty-state">No bookings yet</div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #222;
+  padding: 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.sub {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Stats ── */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+.stat {
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 500;
+  color: #222;
+}
+
+/* ── Filters ── */
+.filters {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.filter-btn {
+  font-size: 12px;
+  padding: 5px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #555;
+}
+
+.filter-btn.active {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+}
+
+/* ── Slots Grid ── */
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.slot {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  cursor: pointer;
+  background: #fff;
+}
+
+.slot:hover:not(.booked) {
+  border-color: #999;
+}
+
+.slot.selected {
+  border-color: #222;
+  background: #f5f5f5;
+}
+
+.slot.booked {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.slot-time {
+  font-size: 13px;
+  font-weight: 500;
+  color: #222;
+}
+
+.slot-period {
+  font-size: 11px;
+  color: #888;
+}
+
+.slot-status {
+  font-size: 10px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.slot.selected .slot-status {
+  color: #555;
+}
+
+/* ── Actions ── */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+button {
+  font-size: 13px;
+  padding: 6px 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  color: #222;
+}
+
+button:hover:not(:disabled) {
+  background: #f5f5f5;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ── Divider ── */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 1rem 0;
+}
+
+/* ── Bookings List ── */
+.bookings-title {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.booked-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.booked-item-time {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.booked-item-period {
+  font-size: 12px;
+  color: #888;
+  margin-left: 4px;
+}
+
+.cancel-btn {
+  font-size: 11px;
+  padding: 3px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  color: #555;
+}
+
+.cancel-btn:hover {
+  background: #f5f5f5;
+}
+
+.empty-state {
+  font-size: 12px;
+  color: #aaa;
+  padding: 6px 0;
+}
